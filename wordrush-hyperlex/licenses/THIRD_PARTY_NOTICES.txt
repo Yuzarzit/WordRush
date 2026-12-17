@@ -1,0 +1,36 @@
+THIRD-PARTY DATA NOTICES
+========================
+
+ENGLISH WORD DATA — SCOWL / HUNSPELL-DERIVED LIST
+------------------------------------------------
+The included dictionaries/en.txt was extracted from the en_US Hunspell
+word-list installed in the build environment (Debian hunspell-en-us / SCOWL).
+The source license and copyright terms are reproduced in
+ dictionaries/ENGLISH-LICENSE.txt. Keep that notice with the file.
+
+ENGLISH WORD DATA — CMU PRONOUNCING DICTIONARY SUPPLEMENT
+--------------------------------------------------------
+The included dictionaries/en_cmu_extra.txt is a filtered alphabetic supplement
+derived from CMUdict word entries. The Carnegie Mellon University copyright,
+redistribution conditions and disclaimer are reproduced in
+ dictionaries/CMUDICT-LICENSE.txt. Keep that notice with the file.
+Some entries may be proper names or unusual pronunciation-dictionary items.
+
+SPANISH WORD DATA
+-----------------
+dictionaries/es.txt is the original alpha seed list.
+dictionaries/es_extra_curated.txt is an additional curated list created for
+this WORDRUSH build. It is not copied from the RLA-ES repository.
+
+OPTIONAL EXTERNAL DICTIONARIES
+------------------------------
+RLA-ES dictionaries are not bundled in this build. If a user imports RLA-ES or
+another external dictionary, that imported file retains its original license.
+The RLA-ES repository describes its data as multi-licensed; consult its current
+LICENSE.md and include all notices/attributions required by the selected terms:
+https://github.com/sbosio/rla-es
+
+WORDRUSH APPLICATION CODE
+-------------------------
+The application code and original documentation are provided under the MIT
+License in LICENSE.txt. Third-party word data is not relicensed by that grant.
