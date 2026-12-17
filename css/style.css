@@ -1,0 +1,52 @@
+/* WORDRUSH HYPERLEX — estilo neón. Los colores están en :root para cambiarlos fácil. */
+:root{--bg:#0b0620;--panel:#171040;--line:#34228a;--cy:#00f0ff;--pk:#ff2bd6;--yl:#ffe14d;--gn:#3dffa0;--rd:#ff4d6d;--tx:#f4f0ff;--mut:#9d93d6}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;min-height:100%;background:radial-gradient(120% 70% at 50% -10%,#3b1090 0,var(--bg) 62%) fixed;color:var(--tx);font:16px/1.4 system-ui,"Segoe UI",Roboto,sans-serif}
+#app{max-width:520px;margin:0 auto;min-height:100vh;padding:max(14px,env(safe-area-inset-top)) 14px max(18px,env(safe-area-inset-bottom));display:flex;flex-direction:column;gap:12px}
+h1,h2,h3,p{margin:0}
+.logo{font-size:clamp(34px,11vw,56px);letter-spacing:2px;text-align:center;font-weight:900;text-shadow:0 0 18px var(--cy)}
+.logo b{color:var(--pk);text-shadow:0 0 18px var(--pk)}
+.sub{text-align:center;color:var(--mut);font-size:12px;letter-spacing:3px}
+.card{display:block;background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:12px 14px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(80px,1fr));gap:8px;text-align:center}
+.stats strong{font-size:22px}
+small{display:block;color:var(--mut);font-size:12px}
+.bar{height:8px;border-radius:8px;background:#2a1a6b;overflow:hidden}
+.bar i{display:block;height:100%;width:100%;background:linear-gradient(90deg,var(--cy),var(--pk));transition:width .1s linear}
+.wide{grid-column:1/-1}
+.btn{font:inherit;font-weight:800;color:var(--tx);width:100%;padding:14px;border:0;border-radius:14px;cursor:pointer;background:linear-gradient(135deg,#5b2bd6,#b01fd0);box-shadow:0 0 16px #7b2cff66;transition:transform .08s}
+.btn:active{transform:scale(.97)}
+.btn.big{font-size:20px;padding:18px;color:#07031a;background:linear-gradient(135deg,var(--cy),#6d5bff)}
+.btn.ghost{background:var(--panel);border:1px solid var(--line);box-shadow:none}
+.btn.sm{padding:10px}
+.row{display:flex;gap:10px}.row>*{flex:1}
+.seg{display:flex;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.seg button{flex:1;padding:10px;border:0;font:inherit;font-weight:800;color:var(--mut);background:var(--panel);cursor:pointer}
+.seg .on{background:var(--pk);color:#fff}
+.txt{width:100%;margin-top:6px;padding:12px;font:inherit;color:var(--tx);background:#0f0830;border:2px solid var(--line);border-radius:12px}
+.word{margin:0;font-size:24px;text-align:center;border-color:var(--cy)}
+.hud{display:flex;justify-content:space-between;align-items:center;font-weight:700}
+.hud b{font-size:40px;color:var(--cy)}.hud b.hot{color:var(--rd);animation:pulse .5s infinite alternate}
+.mut{color:var(--yl);font-size:13px;text-align:center}
+.pl{display:flex;gap:10px;align-items:center;padding:3px 0}.pl span:nth-child(2){flex:1}
+.pl.me{color:var(--yl);font-weight:800}.pl em{color:var(--pk);font-style:normal}
+.hype{min-height:36px;text-align:center;font-weight:900;font-size:22px}
+.hype.t1{color:var(--gn)}.hype.t2{color:var(--yl);font-size:28px}.hype.t3{color:var(--pk);font-size:32px;text-shadow:0 0 14px var(--pk)}
+.pop{animation:pop .35s ease-out}
+.feed p{padding:2px 0}.feed .good{color:var(--gn)}.feed .bad{color:var(--rd)}.feed .rival{color:var(--mut);font-size:13px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+.chips i{padding:3px 8px;font-style:normal;background:#27186b;border-radius:10px}
+.chips i.gold{background:var(--yl);color:#1b1000;font-weight:800}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:8px}.grid b{font-size:22px}
+.lock{opacity:.4}.ach{color:var(--yl)}
+.intro{margin:auto;text-align:center;animation:pop .4s}
+.shake{animation:shake .25s}
+.toast{position:fixed;left:50%;bottom:30px;transform:translateX(-50%);z-index:9;padding:10px 16px;background:var(--panel);border:1px solid var(--cy);border-radius:12px}
+#fx{position:fixed;inset:0;z-index:5;overflow:hidden;pointer-events:none}
+#fx span{position:absolute;left:50%;top:40%;width:9px;height:9px;border-radius:2px;background:var(--c);animation:fly .9s ease-out forwards}
+body.flash{box-shadow:inset 0 0 90px var(--pk)}
+@keyframes pop{from{transform:scale(.6);opacity:0}to{transform:scale(1);opacity:1}}
+@keyframes shake{25%{transform:translateX(-8px)}75%{transform:translateX(8px)}}
+@keyframes pulse{to{transform:scale(1.15)}}
+@keyframes fly{to{transform:translate(var(--x),var(--y)) rotate(540deg);opacity:0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
